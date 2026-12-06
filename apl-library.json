@@ -1,0 +1,20 @@
+{
+  "name": "webp",
+  "package": "webp",
+  "version": "1.0.0",
+  "title": "مكتبة webp — مكتبة webp للغة APL للغة APL",
+  "description": "مكتبة webp للغة APL. كلمات عربية للغة APL تلف حزمة webp.",
+  "entry": "webp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "webp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "webp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-webp"
+}
