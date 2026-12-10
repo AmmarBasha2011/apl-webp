@@ -3,7 +3,7 @@
  "package": "webp",
  "version": "1.0.0",
  "title": "مكتبة webp للغة APL",
- "description": "مكتبة webp للغة APL. كلمات عربية للغة APL تلف حزمة webp.",
+ "description": "قراءة صور WebP وحفظها بأسماء عربية: التحويل والجودة.",
  "entry": "webp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
